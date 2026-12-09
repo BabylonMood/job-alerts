@@ -1,8 +1,8 @@
-# Radar de empleo
+# Job Alerts
 
 [English](README.md) · [Español](README.es.md)
 
-Las ofertas nuevas llegan repartidas en cinco portales y en mails de alerta que nadie revisa a tiempo. Radar de empleo junta esas alertas en una casilla dedicada, las limpia, las filtra por palabras clave y publica un único dashboard estático. Está pensado para personas que buscan trabajo y equipos que coordinan una búsqueda compartida, sin scrapear portales ni violar sus términos. Un script en Python lee la casilla por IMAP, ignora acentos y mayúsculas, sanea URLs y tokens, escribe `jobs.json`, y GitHub Actions actualiza el sitio en GitHub Pages cada 30 minutos. El resultado es un pipeline sin scraping, hecho con Python, IMAP, GitHub Actions y HTML/JS estático, que además genera borradores de postulación sin enviarlos.
+Las ofertas nuevas llegan repartidas en cinco portales y en mails de alerta que nadie revisa a tiempo. Job Alerts junta esas alertas en una casilla dedicada, las limpia, las filtra por palabras clave y publica un único dashboard estático. Está pensado para personas que buscan trabajo y equipos que coordinan una búsqueda compartida, sin scrapear portales ni violar sus términos. Un script en Python lee la casilla por IMAP, ignora acentos y mayúsculas, sanea URLs y tokens, escribe `jobs.json`, y GitHub Actions actualiza el sitio en GitHub Pages cada 30 minutos. El resultado es un pipeline sin scraping, hecho con Python, IMAP, GitHub Actions y HTML/JS estático, que además genera borradores de postulación sin enviarlos.
 
 ## Cómo funciona
 

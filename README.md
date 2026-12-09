@@ -1,8 +1,8 @@
-﻿# Job Alerts Radar
+﻿# Job Alerts
 
 [English](README.md) Â· [EspaÃ±ol](README.es.md)
 
-New job offers arrive scattered across five portals and email alerts nobody reviews on time. Job Alerts Radar collects those alerts in a dedicated inbox, cleans and filters them by keywords, and publishes one static dashboard. It is for job seekers and teams running a shared search who want a single feed without scraping portals or violating their terms. A Python script reads the inbox over IMAP, ignores accents and case, sanitizes URLs and tokens, writes `jobs.json`, and GitHub Actions refreshes the GitHub Pages site every 30 minutes. The result is a zero-scraping pipeline built with Python, IMAP, GitHub Actions and static HTML/JS that also drafts application emails without sending them.
+New job offers arrive scattered across five portals and email alerts nobody reviews on time. Job Alerts collects those alerts in a dedicated inbox, cleans and filters them by keywords, and publishes one static dashboard. It is for job seekers and teams running a shared search who want a single feed without scraping portals or violating their terms. A Python script reads the inbox over IMAP, ignores accents and case, sanitizes URLs and tokens, writes `jobs.json`, and GitHub Actions refreshes the GitHub Pages site every 30 minutes. The result is a zero-scraping pipeline built with Python, IMAP, GitHub Actions and static HTML/JS that also drafts application emails without sending them.
 
 ## How it works
 
