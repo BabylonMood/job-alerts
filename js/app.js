@@ -427,7 +427,7 @@ function clearLocalData() {
   loadJobs();
 }
 
-function resetStatus() {function resetStatus() {
+function resetStatus() {
   if (!confirm('¿Restablecer todos los estados a "Nuevo" en este navegador?')) return;
   STATUS = {};
   saveJSON(STATUS_KEY, {});
