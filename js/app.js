@@ -2,6 +2,8 @@
 
 const STATUS_KEY = 'job-alert-status';
 const PREFS_KEY = 'job-alert-prefs';
+const PERSONAL_KEY = 'job-alerts-personal-jobs';
+const MODE_KEY = 'job-alerts-mode'; // 'example' | 'local'
 const AUTO_REFRESH_MS = 15 * 60 * 1000;
 const MAX_AGE_DAYS = 14;
 
@@ -333,11 +335,49 @@ function setStatus(id, status) {
   renderStats();
 }
 
+function getMode() {
+  return localStorage.getItem(MODE_KEY) || 'example';
+}
+
+function getPersonalJobs() {
+  const data = loadJSON(PERSONAL_KEY, []);
+  return Array.isArray(data) ? data : [];
+}
+
+function setPersonalJobs(jobs) {
+  saveJSON(PERSONAL_KEY, jobs);
+}
+
+function updateModeUI() {
+  const badge = $('mode-badge');
+  const text = $('mode-text');
+  if (!badge || !text) return;
+  if (getMode() === 'local') {
+    badge.textContent = 'modo personal (local)';
+    badge.classList.add('local');
+    text.textContent = 'Mostrando tus alertas guardadas en este navegador. Nada se sube a internet.';
+  } else {
+    badge.textContent = 'ejemplo público';
+    badge.classList.remove('local');
+    text.textContent = 'Mostrando el ejemplo de Manuel (profesor). Tus datos reales quedan solo en tu navegador.';
+  }
+}
+
 async function loadJobs() {
   try {
-    const res = await fetch('jobs.json?_=' + Date.now());
-    if (!res.ok) throw new Error('no jobs.json');
-    const data = await res.json();
+    let data;
+    if (getMode() === 'local') {
+      data = getPersonalJobs();
+      if (!data.length) {
+        localStorage.setItem(MODE_KEY, 'example');
+        updateModeUI();
+      }
+    }
+    if (getMode() !== 'local') {
+      const res = await fetch('jobs.json?_=' + Date.now());
+      if (!res.ok) throw new Error('no jobs.json');
+      data = await res.json();
+    }
     JOBS = Array.isArray(data) ? data : [];
     JOBS.sort((a, b) => new Date(b.found_at) - new Date(a.found_at));
   } catch (e) {
@@ -345,7 +385,8 @@ async function loadJobs() {
       '<div class="empty">No pude leer jobs.json (¿lo estás abriendo con doble clic? los ' +
       'navegadores bloquean fetch() sobre archivos locales). Corré ' +
       '<code>python3 -m http.server</code> en esta carpeta y abrí ' +
-      '<code>http://localhost:8000</code>, o publicá la carpeta con GitHub Pages.</div>';
+      '<code>http://localhost:8000</code>, o publicá la carpeta con GitHub Pages. ' +
+      'También podés usar <strong>Cargar mis alertas (JSON local)</strong>.</div>';
     return;
   }
   const stored = loadJSON(STATUS_KEY, {});
@@ -354,9 +395,39 @@ async function loadJobs() {
   populateSourceFilter();
   renderStats();
   render();
+  updateModeUI();
 }
 
-function resetStatus() {
+function importLocalFile(file) {
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const data = JSON.parse(String(reader.result || '[]'));
+      const jobs = Array.isArray(data) ? data : (Array.isArray(data.jobs) ? data.jobs : null);
+      if (!jobs) throw new Error('El JSON debe ser un array de ofertas.');
+      setPersonalJobs(jobs);
+      localStorage.setItem(MODE_KEY, 'local');
+      loadJobs();
+    } catch (e) {
+      alert('No pude cargar ese archivo: ' + (e.message || e));
+    }
+  };
+  reader.readAsText(file);
+}
+
+function useExample() {
+  localStorage.setItem(MODE_KEY, 'example');
+  loadJobs();
+}
+
+function clearLocalData() {
+  if (!confirm('¿Borrar tus alertas locales guardadas en este navegador? (no afecta el ejemplo público)')) return;
+  localStorage.removeItem(PERSONAL_KEY);
+  localStorage.setItem(MODE_KEY, 'example');
+  loadJobs();
+}
+
+function resetStatus() {function resetStatus() {
   if (!confirm('¿Restablecer todos los estados a "Nuevo" en este navegador?')) return;
   STATUS = {};
   saveJSON(STATUS_KEY, {});
@@ -461,6 +532,16 @@ function init() {
   $('btn-mark-all').addEventListener('click', markAllReviewed);
   $('btn-reset-status').addEventListener('click', resetStatus);
   $('btn-export-status').addEventListener('click', exportStatus);
+  const fileInput = $('file-import');
+  if (fileInput) fileInput.addEventListener('change', (e) => {
+    const f = e.target.files && e.target.files[0];
+    if (f) importLocalFile(f);
+    e.target.value = '';
+  });
+  const exBtn = $('btn-use-example');
+  if (exBtn) exBtn.addEventListener('click', useExample);
+  const clearBtn = $('btn-clear-local');
+  if (clearBtn) clearBtn.addEventListener('click', clearLocalData);
 
   setInterval(loadJobs, AUTO_REFRESH_MS);
   loadJobs();

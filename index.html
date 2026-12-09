@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Radar de empleo</title>
+  <title>Job Alerts</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='%233ddc97' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%233ddc97'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,8 +14,11 @@
 <div class="wrap">
   <header>
     <div class="title-row">
-      <h1>Radar de empleo</h1>
-      <span class="subtitle">monitoreo de ofertas · lee <code>jobs.json</code></span>
+      <div class="brand-mark" aria-hidden="true"><span class="brand-dot"></span></div>
+      <div>
+        <h1>Job Alerts</h1>
+        <span class="subtitle">tu radar de ofertas · seguimiento claro, sin ruido</span>
+      </div>
       <button id="btn-refresh" class="ghost-btn" title="Recargar ofertas">&#10227;</button>
     </div>
     <div class="scanbar">
@@ -58,20 +61,34 @@
     <button id="btn-share" class="ghost-btn" title="Copiar un link con estos filtros">Copiar link de búsqueda</button>
   </div>
 
+  <div class="personal-bar" id="personal-bar">
+    <div class="personal-left">
+      <span class="personal-badge" id="mode-badge">ejemplo público</span>
+      <span class="personal-text" id="mode-text">Mostrando el ejemplo de Manuel (profesor). Tus datos reales quedan solo en tu navegador.</span>
+    </div>
+    <div class="personal-actions">
+      <label class="ghost-btn file-btn" title="Cargar un jobs.json local (no se sube a internet)">
+        Cargar mis alertas (JSON local)
+        <input type="file" id="file-import" accept=".json,application/json" hidden>
+      </label>
+      <button id="btn-use-example" class="ghost-btn" type="button">Ver ejemplo Manuel</button>
+      <button id="btn-clear-local" class="ghost-btn" type="button">Borrar mis datos locales</button>
+    </div>
+  </div>
+
   <div id="job-list"></div>
   <div class="empty" id="empty-state" style="display:none;">No hay ofertas que coincidan con el filtro.</div>
 
   <footer>
     <p>
-      Datos cargados desde <code>jobs.json</code> en esta misma carpeta. Si ese archivo lo actualiza
-      el script de escaneo (<code>scan_email.py</code> / GitHub Actions), esta página se refresca
-      sola cada 15 minutos o cuando la recargás.
+      <strong>Job Alerts</strong> carga <code>jobs.json</code> (ejemplo público). Para usar tus alertas reales sin exponerlas, usá <em>"Cargar mis alertas (JSON local)"</em>: el archivo se lee solo en tu navegador y no se sube a ningún servidor.
     </p>
     <p class="muted">
-      Los estados (Nuevo / Revisado / Descartado) se guardan en este navegador (localStorage).
+      Los estados y tus alertas locales se guardan en este navegador (localStorage).
       <button id="btn-export-status" class="link-inline">Exportar estados</button> ·
       <button id="btn-reset-status" class="link-inline">Restablecer estados</button>
     </p>
+    <p class="muted owner-note">© 2027 Iara Carrero · Proyecto personal. Todos los derechos reservados.</p>
   </footer>
 </div>
 

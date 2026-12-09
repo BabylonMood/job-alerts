@@ -196,3 +196,17 @@ footer code{background:var(--surface); padding:1px 5px; border-radius:4px;}
   .scanbar{gap:16px;}
   .status-select{margin-left:0;}
 }
+.personal-bar{margin:0 0 16px;padding:12px 14px;border:1px solid var(--border);background:linear-gradient(180deg, rgba(61,220,151,.06), rgba(27,32,40,.0)), var(--surface);border-radius:var(--radius);display:flex;gap:12px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.personal-left{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.personal-badge{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:var(--signal-dim);color:var(--signal);border:1px solid rgba(61,220,151,.25);white-space:nowrap}
+.personal-badge.local{background:rgba(232,163,61,.14);color:var(--amber);border-color:rgba(232,163,61,.28)}
+.personal-text{font-size:12px;color:var(--muted);line-height:1.5;max-width:620px}
+.personal-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.file-btn{cursor:pointer}
+.brand-mark{width:34px;height:34px;border-radius:10px;border:1px solid rgba(61,220,151,.35);display:flex;align-items:center;justify-content:center;background:rgba(61,220,151,.06);position:relative;flex:0 0 auto}
+.brand-mark::before{content:"";position:absolute;inset:6px;border-radius:999px;border:1px solid rgba(61,220,151,.35)}
+.brand-dot{width:7px;height:7px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 4px rgba(61,220,151,.10)}
+.title-row{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.title-row > div:nth-child(2){margin-right:auto}
+.owner-note{margin-top:10px;opacity:.85}
+@media (max-width:640px){.personal-bar{flex-direction:column}.personal-actions{width:100%}}
