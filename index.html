@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radar de empleo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='none' stroke='%233ddc97' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%233ddc97'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="title-row">
+      <h1>Radar de empleo</h1>
+      <span class="subtitle">monitoreo de ofertas · lee <code>jobs.json</code></span>
+      <button id="btn-refresh" class="ghost-btn" title="Recargar ofertas">&#10227;</button>
+    </div>
+    <div class="scanbar">
+      <div class="stat"><span class="n" id="stat-total">&ndash;</span><span class="l">ofertas totales</span></div>
+      <div class="stat signal"><span class="n" id="stat-new">&ndash;</span><span class="l">nuevas</span></div>
+      <div class="stat"><span class="n" id="stat-last">&ndash;</span><span class="l">último escaneo</span></div>
+      <div class="stat"><span class="n" id="stat-sources">&ndash;</span><span class="l">fuentes activas</span></div>
+    </div>
+  </header>
+
+  <div class="filters">
+    <input type="text" id="search" placeholder="Buscar por título, empresa o palabra clave..." autocomplete="off">
+    <select id="filter-source"><option value="">Todas las fuentes</option></select>
+    <select id="filter-status">
+      <option value="">Todos los estados</option>
+      <option value="new">Nuevo</option>
+      <option value="reviewed">Revisado</option>
+      <option value="discarded">Descartado</option>
+    </select>
+    <label class="check">
+      <input type="checkbox" id="hide-discarded" checked>
+      Ocultar descartadas
+    </label>
+    <label class="check">
+      <input type="checkbox" id="hide-old" checked>
+      Ocultar +14 días
+    </label>
+    <button id="btn-mark-all" class="ghost-btn" title="Pasar todas las ofertas nuevas a Revisado">Marcar todas revisadas</button>
+  </div>
+
+  <div class="filters filters-extra">
+    <input type="text" id="kw-include" placeholder="Incluir palabras clave (ej: marketing, inglés, trainee) — separadas por coma" autocomplete="off">
+    <input type="text" id="kw-exclude" placeholder="Excluir palabras (ej: ventas, presencial) — separadas por coma" autocomplete="off">
+    <select id="filter-lang" title="Idioma del anuncio">
+      <option value="">Todos los idiomas</option>
+      <option value="es">Español</option>
+      <option value="en">Inglés</option>
+      <option value="pt">Portugués</option>
+    </select>
+    <button id="btn-share" class="ghost-btn" title="Copiar un link con estos filtros">Copiar link de búsqueda</button>
+  </div>
+
+  <div id="job-list"></div>
+  <div class="empty" id="empty-state" style="display:none;">No hay ofertas que coincidan con el filtro.</div>
+
+  <footer>
+    <p>
+      Datos cargados desde <code>jobs.json</code> en esta misma carpeta. Si ese archivo lo actualiza
+      el script de escaneo (<code>scan_email.py</code> / GitHub Actions), esta página se refresca
+      sola cada 15 minutos o cuando la recargás.
+    </p>
+    <p class="muted">
+      Los estados (Nuevo / Revisado / Descartado) se guardan en este navegador (localStorage).
+      <button id="btn-export-status" class="link-inline">Exportar estados</button> ·
+      <button id="btn-reset-status" class="link-inline">Restablecer estados</button>
+    </p>
+  </footer>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
