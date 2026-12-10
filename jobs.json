@@ -5,7 +5,11 @@
     "company": "Colegio San Martín",
     "source": "linkedin",
     "url": "https://www.linkedin.com/jobs/",
-    "matched_keywords": ["profesor", "docente", "secundario"],
+    "matched_keywords": [
+      "profesor",
+      "docente",
+      "secundario"
+    ],
     "found_at": "2026-12-09T10:00:00+00:00",
     "snippet": "Ejemplo: búsqueda laboral de Manuel (profesor). Se busca docente de Historia para nivel secundario. Jornada simple, turno mañana.",
     "status": "new"
@@ -16,7 +20,10 @@
     "company": "Instituto Manuel Belgrano",
     "source": "computrabajo",
     "url": "https://ar.computrabajo.com/",
-    "matched_keywords": ["docente", "ciencias sociales"],
+    "matched_keywords": [
+      "docente",
+      "ciencias sociales"
+    ],
     "found_at": "2026-12-08T14:30:00+00:00",
     "snippet": "Ejemplo: búsqueda laboral de Manuel (profesor). Escuela privada incorpora docente de Ciencias Sociales. Experiencia mínima 2 años.",
     "status": "new"
@@ -27,7 +34,11 @@
     "company": "Plataforma Educa Online",
     "source": "bumeran",
     "url": "https://www.bumeran.com.ar/",
-    "matched_keywords": ["tutor", "historia", "educación"],
+    "matched_keywords": [
+      "tutor",
+      "historia",
+      "educación"
+    ],
     "found_at": "2026-12-07T09:15:00+00:00",
     "snippet": "Ejemplo: búsqueda laboral de Manuel (profesor). Tutoría virtual para estudiantes de secundaria. Modalidad remota, horario flexible.",
     "status": "saved"
