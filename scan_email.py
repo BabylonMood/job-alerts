@@ -444,15 +444,23 @@ def main():
                         if job_id in seen_set:
                             continue
 
+                        def _clean_text_urls(text):
+                            def _cu(m):
+                                u = m.group(0)
+                                if "linkedin.com/" in u:
+                                    return u.split("?")[0]
+                                return clean_url(u, "otro")
+                            return re.sub(r"https?://[^\s\"\'<>]+", _cu, str(text or ""))
+
                         job = {
                             "id": job_id,
-                            "title": extracted["title"],
+                            "title": _clean_text_urls(extracted["title"]),
                             "company": extracted["company"],
                             "source": source,
-                            "url": extracted["url"],
+                            "url": clean_url(extracted["url"], source),
                             "matched_keywords": matched,
                             "found_at": datetime.now(timezone.utc).isoformat(),
-                            "snippet": extracted["snippet"],
+                            "snippet": _clean_text_urls(extracted["snippet"]),
                             "status": existing_status.get(job_id, "new"),
                         }
                         new_jobs.append(job)
