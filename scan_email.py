@@ -57,13 +57,13 @@ def load_dotenv(path=".env"):
 def load_config():
     if not os.path.exists(CONFIG_PATH):
         sys.exit(f"No encontré {CONFIG_PATH}. Copiá config.example.json a config.json y completalo.")
-    with open(CONFIG_PATH, "r", encoding="utf-8") as f:
+    with open(CONFIG_PATH, "r", encoding="utf-8-sig") as f:
         return json.load(f)
 
 
 def load_json(path, default):
     if os.path.exists(path):
-        with open(path, "r", encoding="utf-8") as f:
+        with open(path, "r", encoding="utf-8-sig") as f:
             return json.load(f)
     return default
 
