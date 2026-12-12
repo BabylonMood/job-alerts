@@ -38,6 +38,22 @@ MAX_SEEN_STORED = 2000
 MAX_JOB_AGE_DAYS = 30
 
 
+def load_dotenv(path=".env"):
+    """Carga variables desde .env si existe (sin dependencias)."""
+    if not os.path.exists(path):
+        return
+    with open(path, "r", encoding="utf-8") as f:
+        for raw in f:
+            line = raw.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, value = line.split("=", 1)
+            key = key.strip()
+            value = value.strip().strip('"').strip("'")
+            if key and key not in os.environ:
+                os.environ[key] = value
+
+
 def load_config():
     if not os.path.exists(CONFIG_PATH):
         sys.exit(f"No encontré {CONFIG_PATH}. Copiá config.example.json a config.json y completalo.")
@@ -47,7 +63,7 @@ def load_config():
 
 def load_json(path, default):
     if os.path.exists(path):
-        with open(path, "r", encoding="utf-8-sig") as f:
+        with open(path, "r", encoding="utf-8") as f:
             return json.load(f)
     return default
 
@@ -158,69 +174,7 @@ BOILERPLATE_FRAGMENTS = [
     "tu empleo caduca",
     "conserva tu candidatura",
     "los datos de contacto de",
-    "gestionar alertas",
-    "cancelar la alerta",
-    "empleos similares a",
-    "ver más empleos",
-    "recibir alertas de empleo",
-    "darse de baja",
-    "linkedin corporation",
 ]
-
-URL_RE = re.compile(r"https?://[^\s\"'<>)]+")
-SENSITIVE_PARAM_RE = re.compile(
-    r"\b(?:lipi|midToken|midSig|trk|trkEmail|eid|otpToken|refId|trackingId|utm_[a-zA-Z]+)=[^\s&\"']+",
-    re.IGNORECASE,
-)
-
-
-PERSONAL_GREETING_RE = re.compile(
-    r"\b(?:Hola|Hi|Hey|Hello),?\s+[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+(?:\s+[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+)?\s*[:·,\-]\s*",
-    re.IGNORECASE,
-)
-PERSONAL_FOOTER_RE = re.compile(
-    r"Este email est[aá] dirigido a .*?(?:\.\s*|$)|Averigua por qu[eé] incluimos esto\.?",
-    re.IGNORECASE,
-)
-
-
-def strip_personal_data(s):
-    """Quita saludos personalizados y footers de LinkedIn que filtran datos del destinatario."""
-    s = normalize_text(s or "")
-    s = PERSONAL_FOOTER_RE.sub(" ", s)
-    s = PERSONAL_GREETING_RE.sub("", s)
-    # nombre suelto residual en patrones comunes (p.ej. "Nombre, solicita...")
-    s = re.sub(r"^[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+,\s+(?=solicita\b|tu solicitud\b)", "", s, flags=re.IGNORECASE)
-    s = re.sub(r"[ \t]{2,}", " ", s).strip()
-    return s
-
-
-def redact_text(value, limit=None):
-    """Limpia cualquier texto que vaya a quedar guardado en jobs.json.
-
-    Saca URLs crudas y parámetros de tracking. También elimina saludos/datos
-    personales del destinatario (p. ej. "Hola, Nombre:").
-    """
-    s = normalize_text(value or "")
-    s = URL_RE.sub(" ", s)
-    s = SENSITIVE_PARAM_RE.sub(" ", s)
-    s = strip_personal_data(s)
-    s = re.sub(r"[ \t]{2,}", " ", s)
-    s = re.sub(r"\s*\n\s*", " ", s)
-    s = s.strip(" ·-|,;:")
-    if limit and len(s) > limit:
-        s = s[:limit].rstrip(" ·-|,;:")
-    return s.strip()
-
-
-def sanitize_job(job):
-    """Aplica la limpieza a una oferta ya guardada (por si quedó data vieja)."""
-    out = dict(job)
-    out["title"] = redact_text(out.get("title"), 140)
-    out["company"] = redact_text(out.get("company"), 100) or "No especificada"
-    out["snippet"] = redact_text(out.get("snippet"), 300)
-    out["url"] = clean_url(out.get("url"), out.get("source", "otro"))
-    return out
 
 
 def clean_url(url, source="otro"):
@@ -412,7 +366,14 @@ def esc_md(s):
     return text
 
 
+def imap_since_date(days):
+    d = datetime.now(timezone.utc) - timedelta(days=days)
+    # IMAP date format: DD-Mon-YYYY (English month)
+    return d.strftime("%d-%b-%Y")
+
+
 def main():
+    load_dotenv()
     config = load_config()
     seen = load_json(SEEN_PATH, [])
     seen_set = set(seen)
@@ -424,6 +385,10 @@ def main():
     imap_pass = os.environ.get("IMAP_PASS", config.get("imap_pass", ""))
     senders = config.get("senders", [])
 
+    search_days = int(os.environ.get("JOB_ALERT_SEARCH_DAYS", config.get("search_days", MAX_JOB_AGE_DAYS)))
+    search_days = max(1, min(search_days, 90))
+    unseen_only = str(os.environ.get("JOB_ALERT_UNSEEN_ONLY", config.get("unseen_only", "false"))).lower() in ("1", "true", "yes")
+
     if not imap_user or not imap_pass:
         sys.exit("Falta IMAP_USER / IMAP_PASS (como variable de entorno o en config.json).")
 
@@ -434,18 +399,28 @@ def main():
         M.select("INBOX")
 
         new_jobs = []
+        since = imap_since_date(search_days)
         for sender in senders:
-            typ, data = M.search(None, f'(FROM "{sender}" UNSEEN)')
+            if unseen_only:
+                criteria = f'(FROM "{sender}" UNSEEN)'
+            else:
+                criteria = f'(FROM "{sender}" SINCE {since})'
+            typ, data = M.search(None, criteria)
             if typ != "OK":
                 continue
             ids = data[0].split()
-            print(f"  {sender}: {len(ids)} mail(es) nuevo(s)")
+            mode = "no le?do(s)" if unseen_only else f"desde {since}"
+            print(f"  {sender}: {len(ids)} mail(es) {mode}")
             for mail_id in ids:
                 try:
-                    typ, msg_data = M.fetch(mail_id, "(RFC822)")
-                    if typ != "OK":
+                    # BODY.PEEK[] evita marcar el correo como le?do
+                    typ, msg_data = M.fetch(mail_id, "(BODY.PEEK[])")
+                    if typ != "OK" or not msg_data or not msg_data[0]:
                         continue
-                    msg = email.message_from_bytes(msg_data[0][1])
+                    raw_msg = msg_data[0][1] if isinstance(msg_data[0], tuple) else None
+                    if raw_msg is None:
+                        continue
+                    msg = email.message_from_bytes(raw_msg)
                     subject = decode_mime(msg.get("Subject"))
                     from_addr = decode_mime(msg.get("From"))
                     raw_body = get_body(msg)
@@ -461,57 +436,29 @@ def main():
                     for extracted in candidates:
                         if not extracted:
                             continue
-                        raw_snippet = extracted.get("snippet") or ""
-                        title = redact_text(extracted.get("title"), 140)
-                        company = redact_text(extracted.get("company"), 100) or "No especificada"
-                        snippet = redact_text(raw_snippet, 300)
-
-                        # Si el título quedó vacío (p.ej. era solo un saludo personalizado),
-                        # intentar recuperar el puesto desde el snippet original.
-                        if not title or is_boilerplate(title):
-                            m = re.search(
-                                r"(?:para un puesto de|puesto de)\s+(.+?)(?:\.|\s+Te lo enviamos|\s*$)",
-                                normalize_text(raw_snippet),
-                                re.IGNORECASE,
-                            )
-                            if m:
-                                title = redact_text(m.group(1), 140)
-                        if not title or is_boilerplate(title):
-                            continue
-
-                        # Limpiar company contaminada con texto largo del digest
-                        mco = re.search(r"^(.+?)\s+est[aá]\s+contratando", company, re.IGNORECASE)
-                        if mco:
-                            company = mco.group(1).strip()
-                        url = clean_url(extracted.get("url"), source)
-
-                        # Ignorar páginas de ayuda/notificaciones personales (no son ofertas)
-                        if "linkedin.com/help/" in url:
-                            continue
-
-                        matched = keyword_match(title, snippet, config)
+                        matched = keyword_match(extracted["title"], extracted["snippet"], config)
                         if matched is None:
                             continue
 
-                        job_id = make_id(source, title, company, url)
+                        job_id = make_id(source, extracted["title"], extracted["company"], extracted["url"])
                         if job_id in seen_set:
                             continue
 
                         job = {
                             "id": job_id,
-                            "title": title,
-                            "company": company,
+                            "title": extracted["title"],
+                            "company": extracted["company"],
                             "source": source,
-                            "url": url,
+                            "url": extracted["url"],
                             "matched_keywords": matched,
                             "found_at": datetime.now(timezone.utc).isoformat(),
-                            "snippet": snippet,
+                            "snippet": extracted["snippet"],
                             "status": existing_status.get(job_id, "new"),
                         }
                         new_jobs.append(job)
                         seen_set.add(job_id)
                 except Exception as e:
-                    print(f"    ⚠ No pude procesar un mail: {e}")
+                    print(f"    No pude procesar un mail: {e}")
 
         if new_jobs:
             new_ids = {j["id"] for j in new_jobs}
@@ -526,7 +473,6 @@ def main():
         if pruned:
             print(f"🗑 {pruned} oferta(s) vencida(s) eliminada(s) (+{MAX_JOB_AGE_DAYS} días)")
 
-        jobs = [sanitize_job(j) for j in jobs]
         jobs = jobs[:MAX_JOBS_STORED]
         save_json(JOBS_PATH, jobs)
         save_json(SEEN_PATH, list(seen_set)[-MAX_SEEN_STORED:])
