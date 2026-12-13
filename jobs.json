@@ -1,5 +1,31 @@
 [
   {
+    "id": "70318e6d366f5313",
+    "title": "Hola, Iara:",
+    "company": "Marsh está contratando para un puesto de Project Management Leader. Te lo enviamos a partir de tu alerta de «Director de proyecto».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4476501427/",
+    "matched_keywords": [
+      "project management"
+    ],
+    "found_at": "2026-12-13T08:02:11.279001+00:00",
+    "snippet": "Hola, Iara: · Marsh está contratando para un puesto de Project Management Leader. Te lo enviamos a partir de tu alerta de «Director de proyecto». · Gestionar alertas: https://www.linkedin.com/comm/jobs/alerts",
+    "status": "new"
+  },
+  {
+    "id": "a7e7495d72e4484e",
+    "title": "--------------------------------------------------------",
+    "company": "Project Manager",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4500501694/",
+    "matched_keywords": [
+      "project manager"
+    ],
+    "found_at": "2026-12-13T08:02:11.279371+00:00",
+    "snippet": "-------------------------------------------------------- · Project Manager · EXL",
+    "status": "new"
+  },
+  {
     "id": "f00bb3fb592d1755",
     "title": "Hola, Iara:",
     "company": "McCANN México está contratando para un puesto de Gerente de Proyectos CRM. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing».",
@@ -3979,32 +4005,6 @@
     ],
     "found_at": "2026-12-12T03:27:38.863179+00:00",
     "snippet": "-------------------------------------------------------- · Marketing y creacion de contenído · veko",
-    "status": "new"
-  },
-  {
-    "id": "a65f5bf81c51bf3f",
-    "title": "--------------------------------------------------------",
-    "company": "Aprendiz de Marketing a Clientes / Remoto",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4494493555/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:38.863568+00:00",
-    "snippet": "-------------------------------------------------------- · Aprendiz de Marketing a Clientes / Remoto · Siigo",
-    "status": "new"
-  },
-  {
-    "id": "593c549f6eb9536b",
-    "title": "--------------------------------------------------------",
-    "company": "Trainee de Customer Experience",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4494759080/",
-    "matched_keywords": [
-      "trainee"
-    ],
-    "found_at": "2026-12-12T03:27:38.864002+00:00",
-    "snippet": "-------------------------------------------------------- · Trainee de Customer Experience · Siemens Energy",
     "status": "new"
   }
 ]
