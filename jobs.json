@@ -1,5 +1,19 @@
 [
   {
+    "id": "5e601a516ed030f5",
+    "title": "Analista de marketing",
+    "company": "Empresa confidencial",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502701681",
+    "matched_keywords": [
+      "marketing",
+      "analista de marketing"
+    ],
+    "found_at": "2026-12-16T22:49:04.876409+00:00",
+    "snippet": "Analista de marketing · Empresa confidencial · Buenos Aires y alrededores",
+    "status": "new"
+  },
+  {
     "id": "82f4d1fa250cad9b",
     "title": "--------------------------------------------------------",
     "company": "Digital Marketing Project Manager (Remote, Cucuta)",
@@ -3997,20 +4011,6 @@
     ],
     "found_at": "2026-12-12T03:27:19.951216+00:00",
     "snippet": "-------------------------------------------------------- · Digital Marketing Account Manager (Remote, Mexico City) · Blacksmith Agency",
-    "status": "new"
-  },
-  {
-    "id": "6a579926a741ba12",
-    "title": "--------------------------------------------------------",
-    "company": "Associate Marketing Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4477497524/",
-    "matched_keywords": [
-      "marketing manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:20.984193+00:00",
-    "snippet": "-------------------------------------------------------- · Associate Marketing Manager · Jazwares, LLC",
     "status": "new"
   }
 ]
