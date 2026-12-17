@@ -1,5 +1,75 @@
 [
   {
+    "id": "7b072a772e048257",
+    "title": "Hola, Iara:",
+    "company": "Joam Agency está contratando para un puesto de Asistente de Marketing y Diseño. Te lo enviamos a partir de tu alerta de «merketing».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502241577/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-17T09:01:30.398984+00:00",
+    "snippet": "Hola, Iara: · Joam Agency está contratando para un puesto de Asistente de Marketing y Diseño. Te lo enviamos a partir de tu alerta de «merketing». · Asistente de Marketing y Diseño",
+    "status": "new"
+  },
+  {
+    "id": "6f4f59fcd06efed8",
+    "title": "--------------------------------------------------------",
+    "company": "Marketing Project Manager",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4501465221/",
+    "matched_keywords": [
+      "marketing project manager",
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-17T09:01:30.399146+00:00",
+    "snippet": "-------------------------------------------------------- · Marketing Project Manager · Alfafam Management Consulting",
+    "status": "new"
+  },
+  {
+    "id": "09b03020ff2eff3d",
+    "title": "--------------------------------------------------------",
+    "company": "Digital Marketing Project Manager (Remote, Valparaiso)",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502745014/",
+    "matched_keywords": [
+      "marketing project manager",
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-17T09:01:30.399223+00:00",
+    "snippet": "-------------------------------------------------------- · Digital Marketing Project Manager (Remote, Valparaiso) · Blacksmith Agency",
+    "status": "new"
+  },
+  {
+    "id": "c2121c5050bfd4a2",
+    "title": "--------------------------------------------------------",
+    "company": "Marketing Operations Project Manager (Remote, Escuintla)",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502731703/",
+    "matched_keywords": [
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-17T09:01:30.399297+00:00",
+    "snippet": "-------------------------------------------------------- · Marketing Operations Project Manager (Remote, Escuintla) · Blacksmith Agency",
+    "status": "new"
+  },
+  {
+    "id": "a9f954408bd9811f",
+    "title": "--------------------------------------------------------",
+    "company": "Marketing Task Coordinator",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502710713/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-17T09:01:30.399378+00:00",
+    "snippet": "-------------------------------------------------------- · Marketing Task Coordinator- LATAM · Pithy Marketing",
+    "status": "new"
+  },
+  {
     "id": "5e601a516ed030f5",
     "title": "Analista de marketing",
     "company": "Empresa confidencial",
@@ -3944,73 +4014,6 @@
     ],
     "found_at": "2026-12-12T03:27:19.055330+00:00",
     "snippet": "-------------------------------------------------------- · Marketing Project Manager · NextGen Ventures",
-    "status": "new"
-  },
-  {
-    "id": "fefdcc2587dc58b2",
-    "title": "Lead Project Manager - Bilingual",
-    "company": "Concentrix",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4483099410/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:27:19.484392+00:00",
-    "snippet": "Lead Project Manager - Bilingual · Concentrix · Buenos Aires",
-    "status": "new"
-  },
-  {
-    "id": "4926422badd1b0c1",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492920889/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:27:19.485240+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager - Ubuntu Embedded Systems · Canonical",
-    "status": "new"
-  },
-  {
-    "id": "dc032523e30b3a09",
-    "title": "--------------------------------------------------------",
-    "company": "Marketing Operations Project Manager (Remote, Huancayo)",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492980430/",
-    "matched_keywords": [
-      "project manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:19.949720+00:00",
-    "snippet": "-------------------------------------------------------- · Marketing Operations Project Manager (Remote, Huancayo) · Blacksmith Agency",
-    "status": "new"
-  },
-  {
-    "id": "354e51139ef56179",
-    "title": "--------------------------------------------------------",
-    "company": "Project Coordinator",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4491946301/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:19.950084+00:00",
-    "snippet": "-------------------------------------------------------- · Project Coordinator – Marketing Agency · Virtustant",
-    "status": "new"
-  },
-  {
-    "id": "22603234f2a91cf4",
-    "title": "--------------------------------------------------------",
-    "company": "Digital Marketing Account Manager (Remote, Mexico City)",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492994010/",
-    "matched_keywords": [
-      "marketing",
-      "account manager"
-    ],
-    "found_at": "2026-12-12T03:27:19.951216+00:00",
-    "snippet": "-------------------------------------------------------- · Digital Marketing Account Manager (Remote, Mexico City) · Blacksmith Agency",
     "status": "new"
   }
 ]
