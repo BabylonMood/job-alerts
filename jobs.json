@@ -1,5 +1,73 @@
 [
   {
+    "id": "96b492eda8238ed3",
+    "title": "Hola, Iara:",
+    "company": "CREATORS WAY CO está contratando para un puesto de PROJECT MANAGER INFLUENCER MARKETING. Te lo enviamos a partir de tu alerta de «Project Manager",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502751723/",
+    "matched_keywords": [
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-17T23:44:04.265654+00:00",
+    "snippet": "Hola, Iara: · CREATORS WAY CO está contratando para un puesto de PROJECT MANAGER INFLUENCER MARKETING. Te lo enviamos a partir de tu alerta de «Project Manager – LATAM». · Gestionar alertas: https://www.linkedin.com/comm/jobs/alerts",
+    "status": "new"
+  },
+  {
+    "id": "07c3f87d5829f7b9",
+    "title": "--------------------------------------------------------",
+    "company": "Marketing Operations Project Manager (Remote, Cali)",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503231824/",
+    "matched_keywords": [
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-17T23:44:04.265774+00:00",
+    "snippet": "-------------------------------------------------------- · Marketing Operations Project Manager (Remote, Cali) · Blacksmith Agency",
+    "status": "new"
+  },
+  {
+    "id": "b22cc8f84c0d8f2a",
+    "title": "--------------------------------------------------------",
+    "company": "Digital Marketing Account Manager (Remote, Bucaramanga)",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503248298/",
+    "matched_keywords": [
+      "marketing",
+      "account manager"
+    ],
+    "found_at": "2026-12-17T23:44:04.265857+00:00",
+    "snippet": "-------------------------------------------------------- · Digital Marketing Account Manager (Remote, Bucaramanga) · Blacksmith Agency",
+    "status": "new"
+  },
+  {
+    "id": "60f16a37e50927f2",
+    "title": "--------------------------------------------------------",
+    "company": "Project Manager",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503054051/",
+    "matched_keywords": [
+      "project manager"
+    ],
+    "found_at": "2026-12-17T23:44:04.265935+00:00",
+    "snippet": "-------------------------------------------------------- · Project Manager · Ofima Software ERP",
+    "status": "new"
+  },
+  {
+    "id": "17f4f8964422047c",
+    "title": "--------------------------------------------------------",
+    "company": "Business Process Improvement Project Management Analyst.",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502776568/",
+    "matched_keywords": [
+      "project management"
+    ],
+    "found_at": "2026-12-17T23:44:04.266014+00:00",
+    "snippet": "-------------------------------------------------------- · Business Process Improvement Project Management Analyst. · Medtronic",
+    "status": "new"
+  },
+  {
     "id": "53c7c7a1e04e9899",
     "title": "--------------------------------------------------------",
     "company": "Marketing Project Manager",
@@ -3939,73 +4007,6 @@
     ],
     "found_at": "2026-12-12T03:27:11.865125+00:00",
     "snippet": "-------------------------------------------------------- · Project Management Leader · Marsh",
-    "status": "new"
-  },
-  {
-    "id": "ef309b51380386a8",
-    "title": "--------------------------------------------------------",
-    "company": "Associate Director, Project Management",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4484758731/",
-    "matched_keywords": [
-      "project management"
-    ],
-    "found_at": "2026-12-12T03:27:12.464286+00:00",
-    "snippet": "-------------------------------------------------------- · Associate Director, Project Management · DEPT®",
-    "status": "new"
-  },
-  {
-    "id": "8149a45bb39ca094",
-    "title": "--------------------------------------------------------",
-    "company": "Ver todos los empleos https://www.linkedin.com/jobs/search",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492289494/",
-    "matched_keywords": [
-      "trainee"
-    ],
-    "found_at": "2026-12-12T03:27:13.063853+00:00",
-    "snippet": "-------------------------------------------------------- · Ver todos los empleos https://www.linkedin.com/jobs/search-results/?keywords=trainee&f_TPR=a1795036863-&f_SAL=f_SA_id_225001%3A272001&geoId=91000011&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL",
-    "status": "new"
-  },
-  {
-    "id": "db6da698de2e4717",
-    "title": "--------------------------------------------------------",
-    "company": "Process Operations Manager (AI Automation)",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4483880856/",
-    "matched_keywords": [
-      "automation"
-    ],
-    "found_at": "2026-12-12T03:27:13.636677+00:00",
-    "snippet": "-------------------------------------------------------- · Process Operations Manager (AI Automation) · Revolut",
-    "status": "new"
-  },
-  {
-    "id": "f31a45f30f5f68d5",
-    "title": "--------------------------------------------------------",
-    "company": "Salesforce Marketing Cloud & MarTech Consultants / Project Leads | €45K",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492163613/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:13.638074+00:00",
-    "snippet": "-------------------------------------------------------- · Salesforce Marketing Cloud & MarTech Consultants / Project Leads | €45K - €55K · Joppy",
-    "status": "new"
-  },
-  {
-    "id": "a570c3a46e0c2001",
-    "title": "Marketing Project Manager (Remote, San Salvador)",
-    "company": "Blacksmith Agency",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492983373/",
-    "matched_keywords": [
-      "marketing project manager",
-      "project manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:14.927219+00:00",
-    "snippet": "Marketing Project Manager (Remote, San Salvador) · Blacksmith Agency · El Salvador",
     "status": "new"
   }
 ]
