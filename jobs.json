@@ -1,5 +1,138 @@
 [
   {
+    "id": "cc4b10aa21215bda",
+    "title": "Hola, Iara:",
+    "company": "Mastercard está contratando para un puesto de Director, Project Management. Te lo enviamos a partir de tu alerta de «Director de proyecto».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4493433830/",
+    "matched_keywords": [
+      "project management"
+    ],
+    "found_at": "2026-12-17T15:40:48.255130+00:00",
+    "snippet": "Hola, Iara: · Mastercard está contratando para un puesto de Director, Project Management. Te lo enviamos a partir de tu alerta de «Director de proyecto». · Gestionar alertas: https://www.linkedin.com/comm/jobs/alerts",
+    "status": "new"
+  },
+  {
+    "id": "1c16f1d0e94eaf7d",
+    "title": "--------------------------------------------------------",
+    "company": "PROJECT MANAGER INFLUENCER MARKETING",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502751723/",
+    "matched_keywords": [
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-17T15:40:48.255799+00:00",
+    "snippet": "-------------------------------------------------------- · PROJECT MANAGER INFLUENCER MARKETING · CREATORS WAY CO",
+    "status": "new"
+  },
+  {
+    "id": "a0945eb0cd175ae3",
+    "title": "Hola, Iara:",
+    "company": "veko está contratando para un puesto de Marketing y Creación de Contenido. Te lo enviamos a partir de tu alerta de «trainee».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503245727/",
+    "matched_keywords": [
+      "marketing",
+      "trainee"
+    ],
+    "found_at": "2026-12-17T15:40:48.707669+00:00",
+    "snippet": "Hola, Iara: · veko está contratando para un puesto de Marketing y Creación de Contenido. Te lo enviamos a partir de tu alerta de «trainee». · Gestionar alertas: https://www.linkedin.com/comm/jobs/alerts",
+    "status": "new"
+  },
+  {
+    "id": "3296d7c711686b30",
+    "title": "--------------------------------------------------------",
+    "company": "Copy Junior",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503264087/",
+    "matched_keywords": [
+      "junior"
+    ],
+    "found_at": "2026-12-17T15:40:48.707754+00:00",
+    "snippet": "-------------------------------------------------------- · Copy Junior · Anagram",
+    "status": "new"
+  },
+  {
+    "id": "53c6541be4423c3d",
+    "title": "--------------------------------------------------------",
+    "company": "Aprendiz de Strategic Marketing Segments",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503038861/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-17T15:40:48.707827+00:00",
+    "snippet": "-------------------------------------------------------- · Aprendiz de Strategic Marketing Segments · Siigo",
+    "status": "new"
+  },
+  {
+    "id": "79123c24a635476f",
+    "title": "--------------------------------------------------------",
+    "company": "Trainee 2027",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4501197766/",
+    "matched_keywords": [
+      "trainee",
+      "gestion de proyectos"
+    ],
+    "found_at": "2026-12-17T15:40:48.707900+00:00",
+    "snippet": "-------------------------------------------------------- · Trainee 2027 - Gestión de Proyectos (Honduras) · Cargill",
+    "status": "new"
+  },
+  {
+    "id": "611322a32428fb34",
+    "title": "--------------------------------------------------------",
+    "company": "Junior Implementation Manager",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503062009/",
+    "matched_keywords": [
+      "junior"
+    ],
+    "found_at": "2026-12-17T15:40:48.707972+00:00",
+    "snippet": "-------------------------------------------------------- · Junior Implementation Manager · Anthropont- The Human Bridge",
+    "status": "new"
+  },
+  {
+    "id": "2504335750eab698",
+    "title": "--------------------------------------------------------",
+    "company": "Analista de Performance Junior",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503219057/",
+    "matched_keywords": [
+      "junior"
+    ],
+    "found_at": "2026-12-17T15:40:48.708041+00:00",
+    "snippet": "-------------------------------------------------------- · Analista de Performance Junior · Main Clue",
+    "status": "new"
+  },
+  {
+    "id": "950bb0fc0587c296",
+    "title": "--------------------------------------------------------",
+    "company": "Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502164897/",
+    "matched_keywords": [
+      "trainee"
+    ],
+    "found_at": "2026-12-17T15:40:48.708129+00:00",
+    "snippet": "-------------------------------------------------------- · Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search-results/",
+    "status": "new"
+  },
+  {
+    "id": "5278ca2817ce8021",
+    "title": "--------------------------------------------------------",
+    "company": "Junior Project Coordinator",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503003399/",
+    "matched_keywords": [
+      "junior"
+    ],
+    "found_at": "2026-12-17T15:40:48.708356+00:00",
+    "snippet": "-------------------------------------------------------- · Junior Project Coordinator · Netrix Global",
+    "status": "new"
+  },
+  {
     "id": "7b072a772e048257",
     "title": "Hola, Iara:",
     "company": "Joam Agency está contratando para un puesto de Asistente de Marketing y Diseño. Te lo enviamos a partir de tu alerta de «merketing».",
@@ -3876,144 +4009,6 @@
     ],
     "found_at": "2026-12-12T03:27:18.182854+00:00",
     "snippet": "Project Manager · Hyland · Colombia",
-    "status": "new"
-  },
-  {
-    "id": "4042ba40e695f70b",
-    "title": "--------------------------------------------------------",
-    "company": "Marketing Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4472063454/",
-    "matched_keywords": [
-      "marketing project manager",
-      "project manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:18.183650+00:00",
-    "snippet": "-------------------------------------------------------- · Marketing Project Manager · Rush Street Interactive",
-    "status": "new"
-  },
-  {
-    "id": "f20185f76a5d8c88",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4491940958/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:27:18.184126+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager · SWARCO ITS",
-    "status": "new"
-  },
-  {
-    "id": "dc8f143814de5295",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492993670/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:27:18.184576+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager · NSIT",
-    "status": "new"
-  },
-  {
-    "id": "67eeead99abb6818",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager/Trial Lead",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4483426061/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:27:18.619983+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager/Trial Lead - FSP - EMEA · Thermo Fisher Scientific",
-    "status": "new"
-  },
-  {
-    "id": "16c9c2c036e9f5e1",
-    "title": "--------------------------------------------------------",
-    "company": "Salesforce Marketing Cloud & MarTech Consultants / Project Leads | €45K",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492596748/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:18.620896+00:00",
-    "snippet": "-------------------------------------------------------- · Salesforce Marketing Cloud & MarTech Consultants / Project Leads | €45K - €55K · Joppy",
-    "status": "new"
-  },
-  {
-    "id": "99548e66514781f2",
-    "title": "--------------------------------------------------------",
-    "company": "Process Optimization & Automation Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4457230579/",
-    "matched_keywords": [
-      "automation"
-    ],
-    "found_at": "2026-12-12T03:27:18.621212+00:00",
-    "snippet": "-------------------------------------------------------- · Process Optimization & Automation Manager · Fever",
-    "status": "new"
-  },
-  {
-    "id": "81d320345ed468e9",
-    "title": "Marketing Project Manager",
-    "company": "Mappa",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492971582/",
-    "matched_keywords": [
-      "marketing project manager",
-      "project manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:19.054065+00:00",
-    "snippet": "Marketing Project Manager · Mappa · México",
-    "status": "new"
-  },
-  {
-    "id": "73fa391b28c2da1a",
-    "title": "--------------------------------------------------------",
-    "company": "Marketing Project Manager (Remote, San Salvador)",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492983373/",
-    "matched_keywords": [
-      "marketing project manager",
-      "project manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:19.054423+00:00",
-    "snippet": "-------------------------------------------------------- · Marketing Project Manager (Remote, San Salvador) · Blacksmith Agency",
-    "status": "new"
-  },
-  {
-    "id": "66e2ac3179f964cc",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492817657/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:27:19.055028+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager · Astrix",
-    "status": "new"
-  },
-  {
-    "id": "a07ef640e9454293",
-    "title": "--------------------------------------------------------",
-    "company": "Marketing Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492730374/",
-    "matched_keywords": [
-      "marketing project manager",
-      "project manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:19.055330+00:00",
-    "snippet": "-------------------------------------------------------- · Marketing Project Manager · NextGen Ventures",
     "status": "new"
   }
 ]
