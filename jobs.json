@@ -1,5 +1,70 @@
 [
   {
+    "id": "b87e258c94a0e7d4",
+    "title": "Hola, Iara:",
+    "company": "Naranja X está contratando para un puesto de JEFE DE PRODUCCIÓN. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502484013/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-18T20:19:41.983695+00:00",
+    "snippet": "Hola, Iara: · Naranja X está contratando para un puesto de JEFE DE PRODUCCIÓN. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing». · Gestionar alertas: https://www.linkedin.com/comm/jobs/alerts",
+    "status": "new"
+  },
+  {
+    "id": "4275e1c009cfd5c1",
+    "title": "--------------------------------------------------------",
+    "company": "Post",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503736490/",
+    "matched_keywords": [
+      "project manager"
+    ],
+    "found_at": "2026-12-18T20:19:41.983779+00:00",
+    "snippet": "-------------------------------------------------------- · Post-Production Project Manager · SAMY Latam",
+    "status": "new"
+  },
+  {
+    "id": "32d574627f9e8df0",
+    "title": "--------------------------------------------------------",
+    "company": "Marketing Program Manager",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4476644412/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-18T20:19:41.983844+00:00",
+    "snippet": "-------------------------------------------------------- · Marketing Program Manager - Assistant Director - EY Global Delivery Services · EY",
+    "status": "new"
+  },
+  {
+    "id": "08ee32d53d00f3da",
+    "title": "--------------------------------------------------------",
+    "company": "Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503743917/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-18T20:19:41.983975+00:00",
+    "snippet": "-------------------------------------------------------- · Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search-results/",
+    "status": "new"
+  },
+  {
+    "id": "9c16a7537d3cfa61",
+    "title": "--------------------------------------------------------",
+    "company": "Ver todos los empleos https://www.linkedin.com/jobs/search",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502440334/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-18T20:19:41.984109+00:00",
+    "snippet": "-------------------------------------------------------- · Ver todos los empleos https://www.linkedin.com/jobs/search-results/",
+    "status": "new"
+  },
+  {
     "id": "06970b542a0e2695",
     "title": "Hola, Iara:",
     "company": "Turing",
@@ -3947,73 +4012,6 @@
     ],
     "found_at": "2026-12-12T03:27:08.940020+00:00",
     "snippet": "-------------------------------------------------------- · Project Manager / Scrum Master · Cognizant",
-    "status": "new"
-  },
-  {
-    "id": "61428bb8c483cc09",
-    "title": "--------------------------------------------------------",
-    "company": "Tech & Marketing Operations Specialist",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4475440573/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:08.940703+00:00",
-    "snippet": "-------------------------------------------------------- · Tech & Marketing Operations Specialist · Aleph",
-    "status": "new"
-  },
-  {
-    "id": "4880e02898a26352",
-    "title": "--------------------------------------------------------",
-    "company": "Coordinador de marketing",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4491430232/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:09.511813+00:00",
-    "snippet": "-------------------------------------------------------- · Coordinador de marketing · Empresa Confidencial",
-    "status": "new"
-  },
-  {
-    "id": "7ada968d53565cb4",
-    "title": "--------------------------------------------------------",
-    "company": "Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4487532353/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:09.512319+00:00",
-    "snippet": "-------------------------------------------------------- · Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search-results/?keywords=Gestor+de+proyectos+de+marketing&f_TPR=a1794952496-&geoId=101526486&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL&originToLandingJobPostings=4491887271,4",
-    "status": "new"
-  },
-  {
-    "id": "8761a66efa587c5b",
-    "title": "--------------------------------------------------------",
-    "company": "Project Marketing Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4491841544/",
-    "matched_keywords": [
-      "project marketing manager",
-      "marketing manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:09.512724+00:00",
-    "snippet": "-------------------------------------------------------- · Project Marketing Manager · Mappa",
-    "status": "new"
-  },
-  {
-    "id": "684cabe6d43d4d8d",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492193095/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:27:10.110958+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager - Remote Work · BairesDev",
     "status": "new"
   }
 ]
