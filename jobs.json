@@ -1,5 +1,44 @@
 [
   {
+    "id": "5a0e13370832ecfa",
+    "title": "Hola, Iara:",
+    "company": "Nestlé está contratando para un puesto de Coordinación Marketing. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503293959/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-19T08:50:37.271139+00:00",
+    "snippet": "Hola, Iara: · Nestlé está contratando para un puesto de Coordinación Marketing. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing». · Gestionar alertas: https://www.linkedin.com/comm/jobs/alerts",
+    "status": "new"
+  },
+  {
+    "id": "f90a8fbb3ccb449c",
+    "title": "--------------------------------------------------------",
+    "company": "Marketing Specialist",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4491887271/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-19T08:50:37.271317+00:00",
+    "snippet": "-------------------------------------------------------- · Marketing Specialist · Align Technology",
+    "status": "new"
+  },
+  {
+    "id": "41ca70ac5ca4b582",
+    "title": "--------------------------------------------------------",
+    "company": "Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502440334/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-19T08:50:37.271409+00:00",
+    "snippet": "-------------------------------------------------------- · Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search-results/",
+    "status": "new"
+  },
+  {
     "id": "b87e258c94a0e7d4",
     "title": "Hola, Iara:",
     "company": "Naranja X está contratando para un puesto de JEFE DE PRODUCCIÓN. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing».",
@@ -3972,46 +4011,6 @@
     ],
     "found_at": "2026-12-12T03:27:08.356857+00:00",
     "snippet": "-------------------------------------------------------- · Operations Lead · Formulated Automation",
-    "status": "new"
-  },
-  {
-    "id": "c13f82f1587ddde6",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager (f/m/d)",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492064820/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:27:08.358174+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager (f/m/d) · TE Connectivity",
-    "status": "new"
-  },
-  {
-    "id": "2ae1d8315d2808d1",
-    "title": "--------------------------------------------------------",
-    "company": "Ecommerce Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4491789731/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:27:08.939691+00:00",
-    "snippet": "-------------------------------------------------------- · Ecommerce Project Manager · Algoworks",
-    "status": "new"
-  },
-  {
-    "id": "f078becf2bf2dffd",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager / Scrum Master",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4491869219/",
-    "matched_keywords": [
-      "project manager",
-      "scrum master"
-    ],
-    "found_at": "2026-12-12T03:27:08.940020+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager / Scrum Master · Cognizant",
     "status": "new"
   }
 ]
