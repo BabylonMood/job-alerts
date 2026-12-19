@@ -1,5 +1,84 @@
 [
   {
+    "id": "16d2b95d262f0400",
+    "title": "Hola, Iara:",
+    "company": "Confidential Company está contratando para un puesto de Director of Project Management. Te lo enviamos a partir de tu alerta de «Director de proyecto».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502999097/",
+    "matched_keywords": [
+      "project management"
+    ],
+    "found_at": "2026-12-19T14:48:27.857344+00:00",
+    "snippet": "Hola, Iara: · Confidential Company está contratando para un puesto de Director of Project Management. Te lo enviamos a partir de tu alerta de «Director de proyecto». · Gestionar alertas: https://www.linkedin.com/comm/jobs/alerts",
+    "status": "new"
+  },
+  {
+    "id": "8224bd799b9fb624",
+    "title": "--------------------------------------------------------",
+    "company": "Analista Administrativo Financeiro Júnior",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503740141/",
+    "matched_keywords": [
+      "junior"
+    ],
+    "found_at": "2026-12-19T14:48:27.857690+00:00",
+    "snippet": "-------------------------------------------------------- · Analista Administrativo Financeiro Júnior · Jobbol",
+    "status": "new"
+  },
+  {
+    "id": "f1bc52775bb78017",
+    "title": "Hola, Iara:",
+    "company": "WPP Production está contratando para un puesto de Project Manager. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503779693/",
+    "matched_keywords": [
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-19T14:48:28.235690+00:00",
+    "snippet": "Hola, Iara: · WPP Production está contratando para un puesto de Project Manager. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing». · Gestionar alertas: https://www.linkedin.com/comm/jobs/alerts",
+    "status": "new"
+  },
+  {
+    "id": "48fb9152c0f94e93",
+    "title": "--------------------------------------------------------",
+    "company": "Associate Managing Consultant, Advisors & Consulting Services, Marketing",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4440181654/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-19T14:48:28.235758+00:00",
+    "snippet": "-------------------------------------------------------- · Associate Managing Consultant, Advisors & Consulting Services, Marketing · Mastercard",
+    "status": "new"
+  },
+  {
+    "id": "4e4d29377edb71ee",
+    "title": "--------------------------------------------------------",
+    "company": "Project Manager para Redes Sociales",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4503911687/",
+    "matched_keywords": [
+      "project manager"
+    ],
+    "found_at": "2026-12-19T14:48:28.235808+00:00",
+    "snippet": "-------------------------------------------------------- · Project Manager para Redes Sociales · Spazios",
+    "status": "new"
+  },
+  {
+    "id": "cf1c0e14f0bd2e3c",
+    "title": "--------------------------------------------------------",
+    "company": "Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502976223/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-19T14:48:28.235869+00:00",
+    "snippet": "-------------------------------------------------------- · Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search-results/",
+    "status": "new"
+  },
+  {
     "id": "5a0e13370832ecfa",
     "title": "Hola, Iara:",
     "company": "Nestlé está contratando para un puesto de Coordinación Marketing. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing».",
@@ -3931,86 +4010,6 @@
     ],
     "found_at": "2026-12-12T03:27:05.916803+00:00",
     "snippet": "-------------------------------------------------------- · Marketing Trainee · D&C Consulting",
-    "status": "new"
-  },
-  {
-    "id": "038998689326877c",
-    "title": "--------------------------------------------------------",
-    "company": "Ver todos los empleos https://www.linkedin.com/jobs/search",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492020453/",
-    "matched_keywords": [
-      "trainee"
-    ],
-    "found_at": "2026-12-12T03:27:05.917334+00:00",
-    "snippet": "-------------------------------------------------------- · Ver todos los empleos https://www.linkedin.com/jobs/search-results/?keywords=trainee&f_TPR=a1794952496-&geoId=91000011&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL",
-    "status": "new"
-  },
-  {
-    "id": "88e21b8e0793f18f",
-    "title": "--------------------------------------------------------",
-    "company": "Marketing Trainee",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4490815271/",
-    "matched_keywords": [
-      "marketing",
-      "trainee"
-    ],
-    "found_at": "2026-12-12T03:27:06.498250+00:00",
-    "snippet": "-------------------------------------------------------- · Marketing Trainee · Anubbe",
-    "status": "new"
-  },
-  {
-    "id": "dbbecbc5aae74e17",
-    "title": "--------------------------------------------------------",
-    "company": "Marketing Automation Specialist / Remoto",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4492069784/",
-    "matched_keywords": [
-      "marketing",
-      "automation"
-    ],
-    "found_at": "2026-12-12T03:27:07.070880+00:00",
-    "snippet": "-------------------------------------------------------- · Marketing Automation Specialist / Remoto · Siigo",
-    "status": "new"
-  },
-  {
-    "id": "1cb483517788cdb9",
-    "title": "--------------------------------------------------------",
-    "company": "Ver todos los empleos https://www.linkedin.com/jobs/search",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4491823903/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:07.071305+00:00",
-    "snippet": "-------------------------------------------------------- · Ver todos los empleos https://www.linkedin.com/jobs/search-results/?keywords=marketing&f_TPR=a1794952496-&f_SAL=f_SA_id_225001%3A272001&geoId=91000011&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL",
-    "status": "new"
-  },
-  {
-    "id": "d052701defd009be",
-    "title": "--------------------------------------------------------",
-    "company": "Director, Project Management",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4484273588/",
-    "matched_keywords": [
-      "project management"
-    ],
-    "found_at": "2026-12-12T03:27:07.755806+00:00",
-    "snippet": "-------------------------------------------------------- · Director, Project Management · Worley",
-    "status": "new"
-  },
-  {
-    "id": "92e5f440aa0a3a75",
-    "title": "--------------------------------------------------------",
-    "company": "Operations Lead",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4491437410/",
-    "matched_keywords": [
-      "automation"
-    ],
-    "found_at": "2026-12-12T03:27:08.356857+00:00",
-    "snippet": "-------------------------------------------------------- · Operations Lead · Formulated Automation",
     "status": "new"
   }
 ]
