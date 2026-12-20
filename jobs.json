@@ -1,5 +1,31 @@
 [
   {
+    "id": "164368c48bd83b4c",
+    "title": "Hola, Iara:",
+    "company": "TV Azteca está contratando para un puesto de Coordinador de Mercadotecnia. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4502483524/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-20T05:25:55.820987+00:00",
+    "snippet": "Hola, Iara: · TV Azteca está contratando para un puesto de Coordinador de Mercadotecnia. Te lo enviamos a partir de tu alerta de «Gestor de proyectos de marketing». · Gestionar alertas: https://www.linkedin.com/comm/jobs/alerts",
+    "status": "new"
+  },
+  {
+    "id": "c10cc8cdd58a1704",
+    "title": "--------------------------------------------------------",
+    "company": "Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4504153784/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-20T05:25:55.821207+00:00",
+    "snippet": "-------------------------------------------------------- · Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search-results/",
+    "status": "new"
+  },
+  {
     "id": "010f69f96c64d1be",
     "title": "--------------------------------------------------------",
     "company": "Operational Excellence (PMO)",
@@ -3983,32 +4009,6 @@
     ],
     "found_at": "2026-12-12T03:27:04.185278+00:00",
     "snippet": "-------------------------------------------------------- · Marketing Trainee · Empresa Confidencial",
-    "status": "new"
-  },
-  {
-    "id": "67a31c014e62b86a",
-    "title": "--------------------------------------------------------",
-    "company": "Ver todos los empleos https://www.linkedin.com/jobs/search",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4491425531/",
-    "matched_keywords": [
-      "trainee"
-    ],
-    "found_at": "2026-12-12T03:27:04.185695+00:00",
-    "snippet": "-------------------------------------------------------- · Ver todos los empleos https://www.linkedin.com/jobs/search-results/?keywords=trainee&f_TPR=a1794865830-&geoId=91000011&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL",
-    "status": "new"
-  },
-  {
-    "id": "5202a38d1fcd8d9b",
-    "title": "--------------------------------------------------------",
-    "company": "Coordinador Senior de Marketing y Comunicación",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4490444443/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:27:04.771729+00:00",
-    "snippet": "-------------------------------------------------------- · Coordinador Senior de Marketing y Comunicación · Escuela de Gastronomía (Búsqueda Confidencial)",
     "status": "new"
   }
 ]
