@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261223">
 </head>
 <body>
 <div class="wrap">
@@ -17,20 +17,20 @@
       <div class="brand-mark" aria-hidden="true"><span class="brand-dot"></span></div>
       <div>
         <h1>Job Alerts</h1>
-        <span class="subtitle">tu radar de ofertas · seguimiento claro, sin ruido</span>
+        <span class="subtitle">tu radar de ofertas Â· seguimiento claro, sin ruido</span>
       </div>
       <button id="btn-refresh" class="ghost-btn" title="Recargar ofertas">&#10227;</button>
     </div>
     <div class="scanbar">
       <div class="stat"><span class="n" id="stat-total">&ndash;</span><span class="l">ofertas totales</span></div>
       <div class="stat signal"><span class="n" id="stat-new">&ndash;</span><span class="l">nuevas</span></div>
-      <div class="stat"><span class="n" id="stat-last">&ndash;</span><span class="l">último escaneo</span></div>
+      <div class="stat"><span class="n" id="stat-last">&ndash;</span><span class="l">Ãºltimo escaneo</span></div>
       <div class="stat"><span class="n" id="stat-sources">&ndash;</span><span class="l">fuentes activas</span></div>
     </div>
   </header>
 
   <div class="filters">
-    <input type="text" id="search" placeholder="Buscar por título, empresa o palabra clave..." autocomplete="off">
+    <input type="text" id="search" placeholder="Buscar por tÃ­tulo, empresa o palabra clave..." autocomplete="off">
     <select id="filter-source"><option value="">Todas las fuentes</option></select>
     <select id="filter-status">
       <option value="">Todos los estados</option>
@@ -44,26 +44,26 @@
     </label>
     <label class="check">
       <input type="checkbox" id="hide-old" checked>
-      Ocultar +14 días
+      Ocultar +14 dÃ­as
     </label>
     <button id="btn-mark-all" class="ghost-btn" title="Pasar todas las ofertas nuevas a Revisado">Marcar todas revisadas</button>
   </div>
 
   <div class="filters filters-extra">
-    <input type="text" id="kw-include" placeholder="Incluir palabras clave (ej: marketing, inglés, trainee) — separadas por coma" autocomplete="off">
-    <input type="text" id="kw-exclude" placeholder="Excluir palabras (ej: ventas, presencial) — separadas por coma" autocomplete="off">
+    <input type="text" id="kw-include" placeholder="Incluir palabras clave (ej: marketing, inglÃ©s, trainee) â€” separadas por coma" autocomplete="off">
+    <input type="text" id="kw-exclude" placeholder="Excluir palabras (ej: ventas, presencial) â€” separadas por coma" autocomplete="off">
     <select id="filter-lang" title="Idioma del anuncio">
       <option value="">Todos los idiomas</option>
-      <option value="es">Español</option>
-      <option value="en">Inglés</option>
-      <option value="pt">Portugués</option>
+      <option value="es">EspaÃ±ol</option>
+      <option value="en">InglÃ©s</option>
+      <option value="pt">PortuguÃ©s</option>
     </select>
-    <button id="btn-share" class="ghost-btn" title="Copiar un link con estos filtros">Copiar link de búsqueda</button>
+    <button id="btn-share" class="ghost-btn" title="Copiar un link con estos filtros">Copiar link de bÃºsqueda</button>
   </div>
 
   <div class="personal-bar" id="personal-bar">
     <div class="personal-left">
-      <span class="personal-badge" id="mode-badge">ejemplo público</span>
+      <span class="personal-badge" id="mode-badge">ejemplo pÃºblico</span>
       <span class="personal-text" id="mode-text">Mostrando el ejemplo de Manuel (profesor). Tus datos reales quedan solo en tu navegador.</span>
     </div>
     <div class="personal-actions">
@@ -81,17 +81,18 @@
 
   <footer>
     <p>
-      <strong>Job Alerts</strong> carga <code>jobs.json</code> (ejemplo público). Para usar tus alertas reales sin exponerlas, usá <em>"Cargar mis alertas (JSON local)"</em>: el archivo se lee solo en tu navegador y no se sube a ningún servidor.
+      <strong>Job Alerts</strong> carga <code>jobs.json</code> (ejemplo pÃºblico). Para usar tus alertas reales sin exponerlas, usÃ¡ <em>"Cargar mis alertas (JSON local)"</em>: el archivo se lee solo en tu navegador y no se sube a ningÃºn servidor.
     </p>
     <p class="muted">
       Los estados y tus alertas locales se guardan en este navegador (localStorage).
-      <button id="btn-export-status" class="link-inline">Exportar estados</button> ·
+      <button id="btn-export-status" class="link-inline">Exportar estados</button> Â·
       <button id="btn-reset-status" class="link-inline">Restablecer estados</button>
     </p>
-    <p class="muted owner-note">© 2027 Iara Carrero · Proyecto personal. Todos los derechos reservados.</p>
+    <p class="muted owner-note">Â© 2027 Iara Carrero Â· Proyecto personal. Todos los derechos reservados.</p>
   </footer>
 </div>
 
-<script src="js/app.js"></script>
+<script src="js/app.js?v=20261223"></script>
 </body>
 </html>
+

@@ -22,9 +22,9 @@ const STATUS_LABELS = {
 };
 
 const LANG_LABELS = {
-  es: 'Español',
-  en: 'Inglés',
-  pt: 'Portugués'
+  es: 'EspaÃ±ol',
+  en: 'InglÃ©s',
+  pt: 'PortuguÃ©s'
 };
 
 const LANG_HINTS = {
@@ -107,9 +107,9 @@ function saveJSON(key, value) {
 
 function timeAgo(iso) {
   const then = new Date(iso);
-  if (isNaN(then)) return '—';
+  if (isNaN(then)) return 'â€”';
   const min = Math.floor((Date.now() - then.getTime()) / 60000);
-  if (min < 1) return 'recién';
+  if (min < 1) return 'reciÃ©n';
   if (min < 60) return 'hace ' + min + ' min';
   const h = Math.floor(min / 60);
   if (h < 24) return 'hace ' + h + ' h';
@@ -119,7 +119,7 @@ function timeAgo(iso) {
 
 function formatDate(iso) {
   const d = new Date(iso);
-  if (isNaN(d)) return '—';
+  if (isNaN(d)) return 'â€”';
   return d.toLocaleString('es-AR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
 }
 
@@ -127,7 +127,7 @@ function renderStats() {
   $('stat-total').textContent = JOBS.length;
   $('stat-new').textContent = JOBS.filter((j) => STATUS[j.id] === 'new').length;
   $('stat-sources').textContent = new Set(JOBS.map((j) => j.source)).size;
-  $('stat-last').textContent = JOBS[0] ? formatDate(JOBS[0].found_at) : '—';
+  $('stat-last').textContent = JOBS[0] ? formatDate(JOBS[0].found_at) : 'â€”';
 }
 
 function populateSourceFilter() {
@@ -171,11 +171,11 @@ function persistPrefs() {
 function buildDraft(job) {
   const kws = (job.matched_keywords || []).join(', ');
   return [
-    'Asunto: Postulación - ' + job.title,
+    'Asunto: PostulaciÃ³n - ' + job.title,
     '',
     'Hola,',
     '',
-    'Me contacto en referencia a la búsqueda de ' + job.title +
+    'Me contacto en referencia a la bÃºsqueda de ' + job.title +
       ' publicada en ' + (SOURCE_LABELS[job.source] || job.source) + '.',
     '',
     'Adjunto mi CV. Cuento con experiencia relacionada a ' + kws +
@@ -357,7 +357,7 @@ function updateModeUI() {
     badge.classList.add('local');
     text.textContent = 'Mostrando tus alertas guardadas en este navegador. Nada se sube a internet.';
   } else {
-    badge.textContent = 'ejemplo público';
+    badge.textContent = 'ejemplo pÃºblico';
     badge.classList.remove('local');
     text.textContent = 'Mostrando el ejemplo de Manuel (profesor). Tus datos reales quedan solo en tu navegador.';
   }
@@ -374,7 +374,7 @@ async function loadJobs() {
       }
     }
     if (getMode() !== 'local') {
-      const res = await fetch('jobs.json?_=' + Date.now());
+      const res = await fetch('jobs.json?_=' + Date.now(), { cache: 'no-store' });
       if (!res.ok) throw new Error('no jobs.json');
       data = await res.json();
     }
@@ -382,11 +382,11 @@ async function loadJobs() {
     JOBS.sort((a, b) => new Date(b.found_at) - new Date(a.found_at));
   } catch (e) {
     $('job-list').innerHTML =
-      '<div class="empty">No pude leer jobs.json (¿lo estás abriendo con doble clic? los ' +
-      'navegadores bloquean fetch() sobre archivos locales). Corré ' +
-      '<code>python3 -m http.server</code> en esta carpeta y abrí ' +
-      '<code>http://localhost:8000</code>, o publicá la carpeta con GitHub Pages. ' +
-      'También podés usar <strong>Cargar mis alertas (JSON local)</strong>.</div>';
+      '<div class="empty">No pude leer jobs.json (Â¿lo estÃ¡s abriendo con doble clic? los ' +
+      'navegadores bloquean fetch() sobre archivos locales). CorrÃ© ' +
+      '<code>python3 -m http.server</code> en esta carpeta y abrÃ­ ' +
+      '<code>http://localhost:8000</code>, o publicÃ¡ la carpeta con GitHub Pages. ' +
+      'TambiÃ©n podÃ©s usar <strong>Cargar mis alertas (JSON local)</strong>.</div>';
     return;
   }
   const stored = loadJSON(STATUS_KEY, {});
@@ -421,14 +421,14 @@ function useExample() {
 }
 
 function clearLocalData() {
-  if (!confirm('¿Borrar tus alertas locales guardadas en este navegador? (no afecta el ejemplo público)')) return;
+  if (!confirm('Â¿Borrar tus alertas locales guardadas en este navegador? (no afecta el ejemplo pÃºblico)')) return;
   localStorage.removeItem(PERSONAL_KEY);
   localStorage.setItem(MODE_KEY, 'example');
   loadJobs();
 }
 
 function resetStatus() {
-  if (!confirm('¿Restablecer todos los estados a "Nuevo" en este navegador?')) return;
+  if (!confirm('Â¿Restablecer todos los estados a "Nuevo" en este navegador?')) return;
   STATUS = {};
   saveJSON(STATUS_KEY, {});
   renderStats();
@@ -495,8 +495,8 @@ async function shareSearch() {
   const ok = await copyText(url);
   const btn = $('btn-share');
   const original = btn.textContent;
-  btn.textContent = ok ? '¡Link copiado!' : 'No se pudo copiar';
-  if (!ok) window.prompt('Copiá este link:', url);
+  btn.textContent = ok ? 'Â¡Link copiado!' : 'No se pudo copiar';
+  if (!ok) window.prompt('CopiÃ¡ este link:', url);
   setTimeout(() => { btn.textContent = original; }, 1600);
 }
 
@@ -548,3 +548,4 @@ function init() {
 }
 
 init();
+
