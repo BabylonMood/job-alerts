@@ -22,9 +22,9 @@ const STATUS_LABELS = {
 };
 
 const LANG_LABELS = {
-  es: 'EspaÃ±ol',
-  en: 'InglÃ©s',
-  pt: 'PortuguÃ©s'
+  es: 'EspaÃƒÂ±ol',
+  en: 'InglÃƒÂ©s',
+  pt: 'PortuguÃƒÂ©s'
 };
 
 const LANG_HINTS = {
@@ -107,9 +107,9 @@ function saveJSON(key, value) {
 
 function timeAgo(iso) {
   const then = new Date(iso);
-  if (isNaN(then)) return 'â€”';
+  if (isNaN(then)) return 'Ã¢â‚¬â€';
   const min = Math.floor((Date.now() - then.getTime()) / 60000);
-  if (min < 1) return 'reciÃ©n';
+  if (min < 1) return 'reciÃƒÂ©n';
   if (min < 60) return 'hace ' + min + ' min';
   const h = Math.floor(min / 60);
   if (h < 24) return 'hace ' + h + ' h';
@@ -119,7 +119,7 @@ function timeAgo(iso) {
 
 function formatDate(iso) {
   const d = new Date(iso);
-  if (isNaN(d)) return 'â€”';
+  if (isNaN(d)) return 'Ã¢â‚¬â€';
   return d.toLocaleString('es-AR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
 }
 
@@ -127,7 +127,7 @@ function renderStats() {
   $('stat-total').textContent = JOBS.length;
   $('stat-new').textContent = JOBS.filter((j) => STATUS[j.id] === 'new').length;
   $('stat-sources').textContent = new Set(JOBS.map((j) => j.source)).size;
-  $('stat-last').textContent = JOBS[0] ? formatDate(JOBS[0].found_at) : 'â€”';
+  $('stat-last').textContent = JOBS[0] ? formatDate(JOBS[0].found_at) : 'Ã¢â‚¬â€';
 }
 
 function populateSourceFilter() {
@@ -171,11 +171,11 @@ function persistPrefs() {
 function buildDraft(job) {
   const kws = (job.matched_keywords || []).join(', ');
   return [
-    'Asunto: PostulaciÃ³n - ' + job.title,
+    'Asunto: PostulaciÃƒÂ³n - ' + job.title,
     '',
     'Hola,',
     '',
-    'Me contacto en referencia a la bÃºsqueda de ' + job.title +
+    'Me contacto en referencia a la bÃƒÂºsqueda de ' + job.title +
       ' publicada en ' + (SOURCE_LABELS[job.source] || job.source) + '.',
     '',
     'Adjunto mi CV. Cuento con experiencia relacionada a ' + kws +
@@ -336,7 +336,7 @@ function setStatus(id, status) {
 }
 
 function getMode() {
-  return localStorage.getItem(MODE_KEY) || 'example';
+  return sessionStorage.getItem(MODE_KEY) || 'example';
 }
 
 function getPersonalJobs() {
@@ -357,7 +357,7 @@ function updateModeUI() {
     badge.classList.add('local');
     text.textContent = 'Mostrando tus alertas guardadas en este navegador. Nada se sube a internet.';
   } else {
-    badge.textContent = 'ejemplo pÃºblico';
+    badge.textContent = 'ejemplo pÃƒÂºblico';
     badge.classList.remove('local');
     text.textContent = 'Mostrando el ejemplo de Manuel (profesor). Tus datos reales quedan solo en tu navegador.';
   }
@@ -369,7 +369,7 @@ async function loadJobs() {
     if (getMode() === 'local') {
       data = getPersonalJobs();
       if (!data.length) {
-        localStorage.setItem(MODE_KEY, 'example');
+        sessionStorage.setItem(MODE_KEY, 'example');
         updateModeUI();
       }
     }
@@ -382,11 +382,11 @@ async function loadJobs() {
     JOBS.sort((a, b) => new Date(b.found_at) - new Date(a.found_at));
   } catch (e) {
     $('job-list').innerHTML =
-      '<div class="empty">No pude leer jobs.json (Â¿lo estÃ¡s abriendo con doble clic? los ' +
-      'navegadores bloquean fetch() sobre archivos locales). CorrÃ© ' +
-      '<code>python3 -m http.server</code> en esta carpeta y abrÃ­ ' +
-      '<code>http://localhost:8000</code>, o publicÃ¡ la carpeta con GitHub Pages. ' +
-      'TambiÃ©n podÃ©s usar <strong>Cargar mis alertas (JSON local)</strong>.</div>';
+      '<div class="empty">No pude leer jobs.json (Ã‚Â¿lo estÃƒÂ¡s abriendo con doble clic? los ' +
+      'navegadores bloquean fetch() sobre archivos locales). CorrÃƒÂ© ' +
+      '<code>python3 -m http.server</code> en esta carpeta y abrÃƒÂ­ ' +
+      '<code>http://localhost:8000</code>, o publicÃƒÂ¡ la carpeta con GitHub Pages. ' +
+      'TambiÃƒÂ©n podÃƒÂ©s usar <strong>Cargar mis alertas (JSON local)</strong>.</div>';
     return;
   }
   const stored = loadJSON(STATUS_KEY, {});
@@ -406,7 +406,7 @@ function importLocalFile(file) {
       const jobs = Array.isArray(data) ? data : (Array.isArray(data.jobs) ? data.jobs : null);
       if (!jobs) throw new Error('El JSON debe ser un array de ofertas.');
       setPersonalJobs(jobs);
-      localStorage.setItem(MODE_KEY, 'local');
+      sessionStorage.setItem(MODE_KEY, 'local');
       loadJobs();
     } catch (e) {
       alert('No pude cargar ese archivo: ' + (e.message || e));
@@ -416,19 +416,19 @@ function importLocalFile(file) {
 }
 
 function useExample() {
-  localStorage.setItem(MODE_KEY, 'example');
+  sessionStorage.setItem(MODE_KEY, 'example');
   loadJobs();
 }
 
 function clearLocalData() {
-  if (!confirm('Â¿Borrar tus alertas locales guardadas en este navegador? (no afecta el ejemplo pÃºblico)')) return;
-  localStorage.removeItem(PERSONAL_KEY);
-  localStorage.setItem(MODE_KEY, 'example');
+  if (!confirm('Ã‚Â¿Borrar tus alertas locales guardadas en este navegador? (no afecta el ejemplo pÃƒÂºblico)')) return;
+  localStorage.removeItem(PERSONAL_KEY); sessionStorage.removeItem(MODE_KEY);
+  sessionStorage.setItem(MODE_KEY, 'example');
   loadJobs();
 }
 
 function resetStatus() {
-  if (!confirm('Â¿Restablecer todos los estados a "Nuevo" en este navegador?')) return;
+  if (!confirm('Ã‚Â¿Restablecer todos los estados a "Nuevo" en este navegador?')) return;
   STATUS = {};
   saveJSON(STATUS_KEY, {});
   renderStats();
@@ -495,8 +495,8 @@ async function shareSearch() {
   const ok = await copyText(url);
   const btn = $('btn-share');
   const original = btn.textContent;
-  btn.textContent = ok ? 'Â¡Link copiado!' : 'No se pudo copiar';
-  if (!ok) window.prompt('CopiÃ¡ este link:', url);
+  btn.textContent = ok ? 'Ã‚Â¡Link copiado!' : 'No se pudo copiar';
+  if (!ok) window.prompt('CopiÃƒÂ¡ este link:', url);
   setTimeout(() => { btn.textContent = original; }, 1600);
 }
 
@@ -548,4 +548,7 @@ function init() {
 }
 
 init();
+
+
+
 
