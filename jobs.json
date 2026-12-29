@@ -1,5 +1,18 @@
 [
   {
+    "id": "86f1d84ea710cd7b",
+    "title": "--------------------------------------------------------",
+    "company": "Project Manager",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4505022749",
+    "matched_keywords": [
+      "project manager"
+    ],
+    "found_at": "2026-12-29T18:58:00.790332+00:00",
+    "snippet": "-------------------------------------------------------- · Project Manager · la empujadora",
+    "status": "new"
+  },
+  {
     "id": "256e9273b2a78f95",
     "title": "Hola, Iara:",
     "company": "GEA Perú está contratando para un puesto de Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia. Te lo enviamos a partir de tu alerta de «trainee».",
@@ -4010,19 +4023,6 @@
     ],
     "found_at": "2026-12-12T03:26:45.944891+00:00",
     "snippet": "-------------------------------------------------------- · Ver todos los empleos https://www.linkedin.com/jobs/search-results/?keywords=trainee&f_TPR=a1794450282-&f_SAL=f_SA_id_225001%3A272001&geoId=91000011&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL",
-    "status": "new"
-  },
-  {
-    "id": "53799921ff7c1d54",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4489284543/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:26:47.099269+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager - Remote Work · BairesDev",
     "status": "new"
   }
 ]
