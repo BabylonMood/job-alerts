@@ -1,5 +1,18 @@
 [
   {
+    "id": "256e9273b2a78f95",
+    "title": "Hola, Iara:",
+    "company": "GEA Perú está contratando para un puesto de Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia. Te lo enviamos a partir de tu alerta de «trainee».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4506616816/",
+    "matched_keywords": [
+      "trainee"
+    ],
+    "found_at": "2026-12-29T11:24:58.066439+00:00",
+    "snippet": "Hola, Iara: · GEA Perú está contratando para un puesto de Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia. Te lo enviamos a partir de tu alerta de «trainee». · Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia",
+    "status": "new"
+  },
+  {
     "id": "b3c07626fda10a5a",
     "title": "Hola, Iara:",
     "company": "Blacksmith Agency está contratando para un puesto de Marketing Project Manager (Remote, Merida). Te lo enviamos a partir de tu alerta de «Project Manager».",
@@ -4010,20 +4023,6 @@
     ],
     "found_at": "2026-12-12T03:26:47.099269+00:00",
     "snippet": "-------------------------------------------------------- · Project Manager - Remote Work · BairesDev",
-    "status": "new"
-  },
-  {
-    "id": "e8da7308f8946c1b",
-    "title": "--------------------------------------------------------",
-    "company": "Event & Sponsorship Marketing Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4490754483/",
-    "matched_keywords": [
-      "marketing manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:26:47.698766+00:00",
-    "snippet": "-------------------------------------------------------- · Event & Sponsorship Marketing Manager · Monster Energy",
     "status": "new"
   }
 ]
