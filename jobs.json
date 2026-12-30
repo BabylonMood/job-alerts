@@ -1,5 +1,61 @@
 [
   {
+    "id": "2cbef175fd0c8d05",
+    "title": "Hola, Iara:",
+    "company": "Blacksmith Agency está contratando para un puesto de Marketing Project Manager (Remote, Tijuana). Te lo enviamos a partir de tu alerta de «merketing».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4507076668/",
+    "matched_keywords": [
+      "marketing project manager",
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-30T14:48:04.873180+00:00",
+    "snippet": "Hola, Iara: · Blacksmith Agency está contratando para un puesto de Marketing Project Manager (Remote, Tijuana). Te lo enviamos a partir de tu alerta de «merketing». · Marketing Project Manager (Remote, Tijuana)",
+    "status": "new"
+  },
+  {
+    "id": "d3d5e4df7921452d",
+    "title": "--------------------------------------------------------",
+    "company": "Marketing Project Manager (Remote, Santiago de los Caballeros)",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4507079467/",
+    "matched_keywords": [
+      "marketing project manager",
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2026-12-30T14:48:04.873251+00:00",
+    "snippet": "-------------------------------------------------------- · Marketing Project Manager (Remote, Santiago de los Caballeros) · Blacksmith Agency",
+    "status": "new"
+  },
+  {
+    "id": "0753647fc21bf68d",
+    "title": "--------------------------------------------------------",
+    "company": "Head of Performance Marketing (Remote)",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4507077981/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-30T14:48:04.873348+00:00",
+    "snippet": "-------------------------------------------------------- · Head of Performance Marketing (Remote) · Viva Talent",
+    "status": "new"
+  },
+  {
+    "id": "572a87fbb9ec7563",
+    "title": "--------------------------------------------------------",
+    "company": "Head of Marketing (Remote)",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4507088724/",
+    "matched_keywords": [
+      "marketing"
+    ],
+    "found_at": "2026-12-30T14:48:04.873439+00:00",
+    "snippet": "-------------------------------------------------------- · Head of Marketing (Remote) · Viva Talent",
+    "status": "new"
+  },
+  {
     "id": "86f1d84ea710cd7b",
     "title": "--------------------------------------------------------",
     "company": "Project Manager",
@@ -3971,58 +4027,6 @@
     ],
     "found_at": "2026-12-12T03:26:45.343179+00:00",
     "snippet": "-------------------------------------------------------- · Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search-results/?keywords=Gestor+de+proyectos+de+marketing&f_TPR=a1794450282-&geoId=101526486&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL&originToLandingJobPostings=4490524429,4",
-    "status": "new"
-  },
-  {
-    "id": "832afac38958d36a",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4488544178/",
-    "matched_keywords": [
-      "project manager"
-    ],
-    "found_at": "2026-12-12T03:26:45.343652+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager – Architecture · Virtustant",
-    "status": "new"
-  },
-  {
-    "id": "8c8038b4ff7f6612",
-    "title": "--------------------------------------------------------",
-    "company": "PMO",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4489282572/",
-    "matched_keywords": [
-      "pmo"
-    ],
-    "found_at": "2026-12-12T03:26:45.344540+00:00",
-    "snippet": "-------------------------------------------------------- · PMO · Grupo Peñaflor",
-    "status": "new"
-  },
-  {
-    "id": "2bb46277a51e6b47",
-    "title": "--------------------------------------------------------",
-    "company": "Asistente Administrativo",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4478704667/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:26:45.941859+00:00",
-    "snippet": "-------------------------------------------------------- · Asistente Administrativo · iBoost Social - Agencia de Marketing",
-    "status": "new"
-  },
-  {
-    "id": "1ec9f448907aa08b",
-    "title": "--------------------------------------------------------",
-    "company": "Ver todos los empleos https://www.linkedin.com/jobs/search",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4489090078/",
-    "matched_keywords": [
-      "trainee"
-    ],
-    "found_at": "2026-12-12T03:26:45.944891+00:00",
-    "snippet": "-------------------------------------------------------- · Ver todos los empleos https://www.linkedin.com/jobs/search-results/?keywords=trainee&f_TPR=a1794450282-&f_SAL=f_SA_id_225001%3A272001&geoId=91000011&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL",
     "status": "new"
   }
 ]
