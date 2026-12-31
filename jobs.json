@@ -1,5 +1,18 @@
 [
   {
+    "id": "34b322c93a0dc4c4",
+    "title": "--------------------------------------------------------",
+    "company": "Project Coordinator",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4505098826/",
+    "matched_keywords": [
+      "automation"
+    ],
+    "found_at": "2026-12-31T08:19:32.303839+00:00",
+    "snippet": "-------------------------------------------------------- · Project Coordinator – Home Automation · Virtustant",
+    "status": "new"
+  },
+  {
     "id": "074cbc8dfd27dfef",
     "title": "Hola, Iara:",
     "company": "Social Element está contratando para un puesto de Project Manager. Te lo enviamos a partir de tu alerta de «Project Manager».",
@@ -4020,19 +4033,6 @@
     ],
     "found_at": "2026-12-12T03:26:42.758981+00:00",
     "snippet": "-------------------------------------------------------- · Senior / Director, Project Management - Rheumatology (Europe) · Worldwide Clinical Trials",
-    "status": "new"
-  },
-  {
-    "id": "0d07647d4e1c5dce",
-    "title": "--------------------------------------------------------",
-    "company": "Director de Producción de Eventos BTL | Senior Event Producer",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4490508706/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:26:43.593669+00:00",
-    "snippet": "-------------------------------------------------------- · Director de Producción de Eventos BTL | Senior Event Producer · Penta Experiential Marketing",
     "status": "new"
   }
 ]
