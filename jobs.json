@@ -1,5 +1,90 @@
 [
   {
+    "id": "b1e670e08781393a",
+    "title": "Lupo Argentina ha visto tu solicitud",
+    "company": "No especificada",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/help/linkedin/answer/4788",
+    "matched_keywords": [
+      "project manager",
+      "marketing",
+      "automation",
+      "workflow"
+    ],
+    "found_at": "2027-01-01T18:38:46.865728+00:00",
+    "snippet": "---------------------------------------- Este email está dirigido a Iara Carrero (Project Manager | Marketing Operations & Workflow Automation (AI).) Averigua por qué incluimos esto: https://www.linkedin.com/help/linkedin/answer/4788",
+    "status": "new"
+  },
+  {
+    "id": "c2e67976ae445c75",
+    "title": "Hola, Iara:",
+    "company": "Marketing Hype está contratando para un puesto de Asistente de Marketing Digital/ Audiovisual. Te lo enviamos a partir de tu alerta de «trainee».",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4481726772/",
+    "matched_keywords": [
+      "marketing",
+      "trainee"
+    ],
+    "found_at": "2027-01-01T18:39:28.205380+00:00",
+    "snippet": "Hola, Iara: · Marketing Hype está contratando para un puesto de Asistente de Marketing Digital/ Audiovisual. Te lo enviamos a partir de tu alerta de «trainee». · Asistente de Marketing Digital/ Audiovisual",
+    "status": "new"
+  },
+  {
+    "id": "183c1bd784b2e61c",
+    "title": "Hola, Iara:",
+    "company": "Blacksmith Agency está contratando para un puesto de Marketing Operations Project Manager (Remote, Bucaramanga). Te lo enviamos a partir de tu alerta de «Project Manager",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4507808972/",
+    "matched_keywords": [
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2027-01-01T18:39:28.661356+00:00",
+    "snippet": "Hola, Iara: · Blacksmith Agency está contratando para un puesto de Marketing Operations Project Manager (Remote, Bucaramanga). Te lo enviamos a partir de tu alerta de «Project Manager – LATAM». · Marketing Operations Project Manager (Remote, Bucaramanga)",
+    "status": "new"
+  },
+  {
+    "id": "09e89b6ed235307c",
+    "title": "--------------------------------------------------------",
+    "company": "Digital Marketing Project Manager (Remote, Medellin)",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4507817628/",
+    "matched_keywords": [
+      "marketing project manager",
+      "project manager",
+      "marketing"
+    ],
+    "found_at": "2027-01-01T18:39:28.661427+00:00",
+    "snippet": "-------------------------------------------------------- · Digital Marketing Project Manager (Remote, Medellin) · Blacksmith Agency",
+    "status": "new"
+  },
+  {
+    "id": "92d8a1a237c365e8",
+    "title": "--------------------------------------------------------",
+    "company": "Project Management & Brand Experience LATAM",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4497986292/",
+    "matched_keywords": [
+      "project management"
+    ],
+    "found_at": "2027-01-01T18:39:28.661487+00:00",
+    "snippet": "-------------------------------------------------------- · Project Management & Brand Experience LATAM · Universidad Europea",
+    "status": "new"
+  },
+  {
+    "id": "da666ad92a304da9",
+    "title": "--------------------------------------------------------",
+    "company": "Project Manager IT Specialist",
+    "source": "linkedin",
+    "url": "https://www.linkedin.com/comm/jobs/view/4506595495/",
+    "matched_keywords": [
+      "project manager"
+    ],
+    "found_at": "2027-01-01T18:39:28.661543+00:00",
+    "snippet": "-------------------------------------------------------- · Project Manager IT Specialist · Accenture Colombia",
+    "status": "new"
+  },
+  {
     "id": "34b322c93a0dc4c4",
     "title": "--------------------------------------------------------",
     "company": "Project Coordinator",
@@ -3953,86 +4038,6 @@
     ],
     "found_at": "2026-12-12T03:26:41.607596+00:00",
     "snippet": "-------------------------------------------------------- · Trainee · Toku",
-    "status": "new"
-  },
-  {
-    "id": "222ff7f09d4a605d",
-    "title": "--------------------------------------------------------",
-    "company": "Trainee Quifatex 2027",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4487886743/",
-    "matched_keywords": [
-      "trainee"
-    ],
-    "found_at": "2026-12-12T03:26:41.607795+00:00",
-    "snippet": "-------------------------------------------------------- · Trainee Quifatex 2027 · Quifatex",
-    "status": "new"
-  },
-  {
-    "id": "dfc69ff28d92acbd",
-    "title": "--------------------------------------------------------",
-    "company": "Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4490006693/",
-    "matched_keywords": [
-      "trainee"
-    ],
-    "found_at": "2026-12-12T03:26:41.608078+00:00",
-    "snippet": "-------------------------------------------------------- · Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search-results/?keywords=trainee&f_TPR=a1794348445-&geoId=91000011&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL",
-    "status": "new"
-  },
-  {
-    "id": "21972b8aa2d3db99",
-    "title": "--------------------------------------------------------",
-    "company": "Project Manager Junior",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4489053018/",
-    "matched_keywords": [
-      "project manager",
-      "junior"
-    ],
-    "found_at": "2026-12-12T03:26:41.608731+00:00",
-    "snippet": "-------------------------------------------------------- · Project Manager Junior · Universia México",
-    "status": "new"
-  },
-  {
-    "id": "416a42279bd726ca",
-    "title": "--------------------------------------------------------",
-    "company": "Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4489975808/",
-    "matched_keywords": [
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:26:42.180063+00:00",
-    "snippet": "-------------------------------------------------------- · Ver todos los empleos en LinkedIn: https://www.linkedin.com/comm/jobs/search-results/?keywords=Gestor+de+proyectos+de+marketing&f_TPR=a1794348445-&geoId=101526486&origin=SEMANTIC_SEARCH_JOB_ALERT_EMAIL&originToLandingJobPostings=4488255358,4",
-    "status": "new"
-  },
-  {
-    "id": "a6be39c557c580af",
-    "title": "--------------------------------------------------------",
-    "company": "Marketing Operations Project Manager (Remote, Santa Cruz de la Sierra)",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4489997362/",
-    "matched_keywords": [
-      "project manager",
-      "marketing"
-    ],
-    "found_at": "2026-12-12T03:26:42.180429+00:00",
-    "snippet": "-------------------------------------------------------- · Marketing Operations Project Manager (Remote, Santa Cruz de la Sierra) · Blacksmith Agency",
-    "status": "new"
-  },
-  {
-    "id": "d1454ae13757e892",
-    "title": "--------------------------------------------------------",
-    "company": "Senior / Director, Project Management",
-    "source": "linkedin",
-    "url": "https://www.linkedin.com/comm/jobs/view/4471941242/",
-    "matched_keywords": [
-      "project management"
-    ],
-    "found_at": "2026-12-12T03:26:42.758981+00:00",
-    "snippet": "-------------------------------------------------------- · Senior / Director, Project Management - Rheumatology (Europe) · Worldwide Clinical Trials",
     "status": "new"
   }
 ]
